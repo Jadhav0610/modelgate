@@ -1,0 +1,10 @@
+target_col: target
+slice_columns: [sex, workclass, occupation, race]
+min_support: 200          # slices with fewer rows are reported, not judged
+n_bootstrap: 1000
+confidence: 0.95
+seed: 42
+overall_metrics: [accuracy, f1]
+overall_tolerance: 0.01   # allowed overall drop
+slice_metric: f1
+slice_tolerance: 0.02     # allowed per-slice drop
